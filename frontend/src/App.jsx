@@ -36,6 +36,7 @@ function App() {
         <Route path="/register/donor" element={<DonorRegister />} />
         <Route path="/register/facility" element={<FacilityForm />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/auth" element={<Navigate to="/login" replace />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
 
